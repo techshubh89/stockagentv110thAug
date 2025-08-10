@@ -1,0 +1,17 @@
+include README.md
+include requirements.txt
+include LICENSE
+include *.md
+include *.txt
+include *.sh
+include *.bat
+recursive-include shubh_stock_agent *.py
+recursive-include shubh_stock_agent *.md
+recursive-include shubh_stock_agent *.txt
+recursive-include shubh_stock_agent *.sh
+recursive-include shubh_stock_agent *.bat
+exclude *.pyc
+exclude __pycache__
+exclude .git*
+exclude .DS_Store
+exclude *.log
